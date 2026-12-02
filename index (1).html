@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV Zian Yuzaba</title>
+  <style>
+    :root { --bg:#f3f4f6; --text:#111827; --btn:#2563eb; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg:#1f2937; --text:#f9fafb; --btn:#3b82f6; }
+    }
+    html, body { height:100%; margin:0; }
+    body { font-family:Arial, Helvetica, sans-serif; background:var(--bg); color:var(--text);
+           display:flex; flex-direction:column; }
+    header { padding:14px 12px; text-align:center; }
+    header h1 { font-size:20px; margin:0 0 10px; }
+    .btn { display:inline-block; margin:4px; padding:10px 18px; background:var(--btn);
+           color:#fff; text-decoration:none; border-radius:6px; font-size:15px; }
+    .viewer { flex:1; min-height:0; }
+    .viewer object { width:100%; height:100%; border:0; }
+    .fallback { padding:30px 16px; text-align:center; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>CV Zian Yuzaba</h1>
+    <a class="btn" href="CV_Zian_Yuzaba.pdf" target="_blank">Buka PDF</a>
+    <a class="btn" href="CV_Zian_Yuzaba.pdf" download>Download CV</a>
+  </header>
+
+  <div class="viewer">
+    <object data="CV_Zian_Yuzaba.pdf" type="application/pdf">
+      <div class="fallback">
+        <p>Browser kamu tidak bisa menampilkan PDF di halaman ini.</p>
+        <a class="btn" href="CV_Zian_Yuzaba.pdf" target="_blank">Klik di sini untuk membuka CV</a>
+      </div>
+    </object>
+  </div>
+</body>
+</html>
